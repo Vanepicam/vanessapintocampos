@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portafolio Vanessa Pinto</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700;9..40,800&family=Special+Elite&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: personal portfolio for recruiters, warm and editorial
+   IDEA a studio's mood board: project cards pinned, hung on a line, typed notes
+   PICTURE floating project cards in the hero and a clothesline of services
+   COLOUR vino #4a1426 ground, rosa #f4b8c8 support, crema #f6efe6 reading bands
+   TYPE DM Sans 800 display + Special Elite typewriter notes + DM Sans text
+   LAYOUT name across the top, cards strip full width below; phone stacks */
+:root{color-scheme:light;--vino:#4a1426;--vino2:#2e0b17;--rosa:#f4b8c8;--rosa2:#e7849f;--crema:#f6efe6;--ink:#2a1018;--mute:#6f5560}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--crema);color:var(--ink);font:16px/1.6 "DM Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{margin:0;line-height:1.05;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:clamp(32px,5vw,52px);font-weight:800}
+h3{font-size:22px;font-weight:700}
+p{margin:0 0 12px}
+a{color:inherit}
+.band{padding:clamp(48px,7vw,96px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.type{font-family:"Special Elite","Courier New",monospace}
+.ph{display:grid;place-items:center;text-align:center;padding:14px;border-radius:14px;background:repeating-linear-gradient(135deg,#f9d3dd 0 12px,#f4c3d0 12px 24px);color:var(--vino);font-size:13px;line-height:1.35;min-height:150px}
+.ph b{display:block;font-size:12px;opacity:.7;margin-bottom:4px}
+.card,.tile,.gal figure{position:relative}
+.snd{position:absolute;top:12px;right:12px;display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:6px 14px 6px 10px;border:0;border-radius:999px;background:#2e0b17cc;color:#f6efe6;font:700 13px "DM Sans",system-ui,sans-serif;cursor:pointer;backdrop-filter:blur(4px)}
+.card .snd,.tile .snd{top:20px;right:20px}
+.snd svg{width:20px;height:20px;fill:currentColor;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+.snd.on{background:var(--rosa);color:var(--vino2)}
+.snd:focus-visible{outline:3px solid var(--rosa2);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.intro{display:none}}
+</style>
+</head>
+<body>
+
+<style>
+.intro{position:fixed;inset:0;z-index:50;background:var(--vino);display:grid;place-items:center;animation:out .6s ease 2.3s forwards;pointer-events:none}
+.intro svg{width:min(34vw,200px)}
+.intro path{fill:none;stroke:var(--rosa);stroke-width:7;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:520;stroke-dashoffset:520;animation:draw 1.7s ease .2s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes out{to{opacity:0;visibility:hidden}}
+</style>
+<div class="intro" aria-hidden="true"><svg viewBox="0 0 140 120"><path d="M18 26C30 22 38 60 52 96C60 70 76 36 96 22C104 17 108 25 100 31C88 42 74 92 126 86"/></svg></div>
+
+<style>
+nav{position:sticky;top:12px;z-index:20;margin:12px auto 0;width:min(1240px,calc(100% - 32px));display:flex;align-items:center;gap:8px;padding:8px 8px 8px 16px;border-radius:999px;background:color-mix(in srgb,var(--vino2) 88%,transparent);backdrop-filter:blur(8px);color:var(--crema)}
+nav .logo svg{width:34px;display:block}
+nav .logo path{fill:none;stroke:var(--rosa);stroke-width:9;stroke-linecap:round}
+nav .links{display:flex;gap:4px;overflow-x:auto;flex:1;scrollbar-width:none}
+nav .links a{flex:none;text-decoration:none;padding:10px 12px;border-radius:999px;font-size:14px;font-weight:500}
+nav .links a:hover{background:#ffffff1a}
+.pill{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 20px;border-radius:999px;background:var(--rosa);color:var(--vino2);font-weight:700;text-decoration:none;white-space:nowrap}
+.pill:hover{background:#fff}
+</style>
+<nav aria-label="Secciones">
+  <a class="logo" href="#inicio" aria-label="Inicio"><svg viewBox="0 0 140 120"><path d="M18 26C30 22 38 60 52 96C60 70 76 36 96 22C104 17 108 25 100 31C88 42 74 92 126 86"/></svg></a>
+  <div class="links"><a href="#sobre">Sobre mí</a><a href="#hago">Qué hago</a><a href="#proyectos">Proyectos</a><a href="#herramientas">Herramientas</a><a href="#experiencia">Experiencia</a></div>
+  <a class="pill" href="#hablemos">Hablemos</a>
+</nav>
+
+<style>
+.hero{background:var(--vino2);color:var(--crema);margin-top:-68px;padding-top:120px;overflow:hidden}
+.hero .type{color:var(--rosa);font-size:clamp(17px,2vw,22px);margin-bottom:18px}
+.hero h1{font-size:clamp(48px,9vw,112px);font-weight:800;letter-spacing:-.04em}
+.hero .role{font-size:clamp(20px,2.6vw,28px);font-weight:500;margin:14px 0 26px;color:var(--rosa)}
+.facts{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:8px}
+.facts span{padding:8px 14px;border:1px solid #ffffff33;border-radius:999px;font-size:14px}
+.vp{max-width:640px;font-size:18px;margin-top:22px;color:#f6efe6dd}
+.deck{display:flex;gap:18px;margin-top:56px;padding:20px 4px 30px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.card{flex:0 0 clamp(180px,22vw,240px);scroll-snap-align:start;background:var(--crema);color:var(--ink);border-radius:16px;padding:10px;box-shadow:0 18px 40px #0006;text-decoration:none;animation:float 6s ease-in-out infinite}
+.card:nth-child(odd){transform:rotate(-3deg)}.card:nth-child(even){transform:rotate(3deg);animation-delay:-3s}
+.card img,.card video{display:block;width:100%;height:240px;object-fit:cover;border-radius:10px}
+.card p{margin:10px 4px 2px;font-weight:700;font-size:15px}
+@keyframes float{50%{translate:0 -10px}}
+</style>
+<header class="band hero" id="inicio">
+  <div class="wrap">
+    <p class="type">Escucho, cuento y conecto.</p>
+    <h1>Vanessa Pinto Campos</h1>
+    <p class="role">Digital Marketing &amp; Content Strategist</p>
+    <div class="facts"><span>Bogotá, Colombia</span><span>+4 años en marketing digital</span><span>Hoy: estrategia y Meta Ads para Club DAM</span><span>Fundadora de CVPrint3D</span></div>
+    <p class="vp">Conecto estrategia, contenido, creadoras y pauta para que las marcas crezcan su comunidad y vendan. Comunicadora Social y Periodista, especialista en Marketing Digital y E-commerce.</p>
+    <div class="deck">
+      <a class="card" href="#c-shr"><img src="media/shr-producto.webp" alt="Producto Smart Hair Repair" width="1100" height="1100"><p>Smart Hair Repair</p></a>
+      <a class="card" href="#c-shr"><video src="media/shr-popup.mp4" poster="media/shr-popup.jpg" width="540" height="960" muted loop playsinline autoplay aria-label="Pop-Up Amaría Hair Science Lab"></video><p>Pop-Up Hair Science Lab</p></a>
+      <a class="card" href="#c-comunidad"><video src="media/shr-teaser.mp4" poster="media/shr-teaser.jpg" width="540" height="720" muted loop playsinline autoplay aria-label="Collage de creadoras UGC"></video><p>Creadoras UGC</p></a>
+      <a class="card" href="#c-clubdam"><video src="media/dam-festival.mp4" poster="media/dam-festival.jpg" width="540" height="960" muted loop playsinline autoplay aria-label="Festival de gimnasia de Club DAM"></video><p>Club DAM</p></a>
+      <a class="card" href="#c-cvprint"><video src="media/cv-matera.mp4" poster="media/cv-matera.jpg" width="540" height="960" muted loop playsinline autoplay aria-label="Matera impresa en 3D"></video><p>CVPrint3D</p></a>
+    </div>
+  </div>
+</header>
+
+<style>
+.sobre{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:clamp(28px,5vw,72px);align-items:center}
+.sobre .me{display:block;width:100%;max-height:560px;object-fit:cover;border-radius:220px 220px 20px 20px}
+.sobre .type{font-size:clamp(20px,2.4vw,28px);line-height:1.35;color:var(--vino);margin:18px 0 22px}
+.edu{display:grid;grid-template-columns:repeat(auto-fit,minmax(14em,1fr));gap:12px;margin-top:20px}
+.edu div{background:#fff;border-radius:14px;padding:14px 16px;font-size:15px}
+.edu b{display:block;color:var(--vino)}
+@media(max-width:760px){.sobre{grid-template-columns:1fr}.sobre .me{max-width:340px;max-height:440px}}
+</style>
+<section class="band" id="sobre">
+  <div class="wrap sobre">
+    <img src="media/yo.webp" alt="Vanessa Pinto Campos" width="857" height="1100" class="me">
+    <div>
+      <h2>Hola, soy Vane</h2>
+      <p class="type">Comunico, creo y conecto. Mi trabajo es convertir una idea de marca en una campaña que la gente quiere ver y comprar.</p>
+      <p>Vengo del periodismo, así que empiezo por la historia: qué quiere decir la marca y a quién. Después la llevo a todo el recorrido del cliente, desde el contenido orgánico y las creadoras UGC hasta la pauta en Meta, la web y el chat de WhatsApp donde se cierra la venta.</p>
+      <p>He trabajado en belleza y cuidado capilar, deporte y educación infantil, salud y bienestar, y en mi propia marca de impresión 3D.</p>
+      <div class="edu">
+        <div><b>Especialización en Marketing Digital y E-commerce</b>Corporación Universitaria Asturias · 2025–2026</div>
+        <div><b>Comunicación Social – Periodismo</b>Fundación Universitaria Los Libertadores · 2017–2021</div>
+        <div><b>Diplomado en Community Management y Plan de Contenidos</b>Politécnico de Colombia · 2024</div>
+        <div><b>Diplomado en Producción y Post Producción de Periodismo Digital</b>Fundación Universitaria Los Libertadores · 2021 · <a href="https://www.youtube.com/@vanessapintocampos5730">Ver mis trabajos en YouTube</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.hago{background:var(--rosa)}
+.hago .lead{max-width:680px;font-size:19px;margin:16px 0 0}
+.line{position:relative;margin-top:40px}
+.line svg{position:absolute;left:0;right:0;top:0;width:100%;height:60px}
+.line path{fill:none;stroke:var(--vino);stroke-width:2}
+.tags3{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,40px);padding-top:34px}
+.tag{position:relative;border-radius:16px;padding:26px 22px 22px;transform-origin:50% -30px;transition:transform .4s}
+.tag::before{content:"";position:absolute;top:-34px;left:50%;width:2px;height:34px;background:var(--vino)}
+.tag::after{content:"";position:absolute;top:-8px;left:calc(50% - 8px);width:16px;height:16px;border-radius:50%;background:var(--rosa2);border:2px solid var(--vino)}
+.tag:nth-child(1){background:var(--vino);color:var(--crema);transform:rotate(-2.5deg)}
+.tag:nth-child(2){background:var(--crema);transform:rotate(1.5deg)}
+.tag:nth-child(3){background:#fff;transform:rotate(-1deg)}
+.tag:hover{transform:rotate(0)}
+.tag h3{margin-bottom:10px}
+.tag ul{margin:12px 0 0;padding-left:18px;font-size:15px}
+@media(max-width:820px){.tags3{grid-template-columns:1fr;gap:44px}.line svg{display:none}}
+</style>
+<section class="band hago" id="hago">
+  <div class="wrap">
+    <h2>Qué hago muy bien</h2>
+    <p class="lead">Pienso la campaña completa: el concepto, el contenido, las creadoras, la pauta y el momento en que alguien compra. Por eso puedo liderar un lanzamiento de punta a punta y medir qué funcionó.</p>
+    <div class="line">
+      <svg viewBox="0 0 1000 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 4 Q500 70 1000 4"/></svg>
+      <div class="tags3">
+        <article class="tag"><h3>Lanzamientos y campañas 360°</h3><p>Planeo campañas por etapas (anticipación, expectativa, lanzamiento y post) que unen contenido, influencers, pauta, web y experiencias físicas.</p><ul><li>Concepto y storytelling</li><li>Early Access y pop-ups</li><li>Funnel awareness, consideración y conversión</li></ul></article>
+        <article class="tag"><h3>Contenido que hace crecer comunidades</h3><p>Diseño parrillas, guiones y programas de creadoras UGC que producen volumen sin perder la voz de la marca.</p><ul><li>TikTok, Instagram y canal de difusión</li><li>Gestión de 10 a 50 creadoras</li><li>Decisiones a partir de la analítica</li></ul></article>
+        <article class="tag"><h3>Campañas que convierten</h3><p>Monto el camino hasta la venta: anuncios en Meta, landing page y un flujo de WhatsApp que lleva la conversación al cierre.</p><ul><li>Meta Ads a mensajes y leads</li><li>Landing pages y e-commerce</li><li>Seguimiento de cada lead</li></ul></article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.nums{background:var(--vino);color:var(--crema)}
+.grid6{display:grid;grid-template-columns:repeat(auto-fit,minmax(11em,1fr));gap:28px 32px;margin-top:34px}
+.grid6 strong{display:block;font-size:clamp(34px,4.4vw,52px);font-weight:800;color:var(--rosa);line-height:1;white-space:nowrap;letter-spacing:-.03em}
+.grid6 span{font-size:15px}
+</style>
+<section class="band nums">
+  <div class="wrap">
+    <h2>Resultados en números</h2>
+    <div class="grid6">
+      <div><strong>111K → 141K</strong><span>seguidores en Instagram de Amaría, en menos de un año</span></div>
+      <div><strong>11K → 25K</strong><span>seguidores en TikTok de Amaría, en menos de un año</span></div>
+      <div><strong>300 → 1.500</strong><span>integrantes del canal de difusión de Instagram</span></div>
+      <div><strong>500</strong><span>ventas en el Early Access de Smart Hair Repair</span></div>
+      <div><strong>+500</strong><span>asistentes a la Pop-Up Hair Science Lab</span></div>
+      <div><strong>50</strong><span>creadoras UGC e influencers en un solo lanzamiento</span></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 28px}
+.chips button{font:inherit;font-size:15px;min-height:44px;padding:8px 18px;border-radius:999px;border:1.5px solid var(--vino);background:transparent;color:var(--vino);cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--vino);color:var(--crema)}
+.chips button:focus-visible,.pill:focus-visible{outline:3px solid var(--rosa2);outline-offset:2px}
+.mosaic{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,17em),1fr));gap:16px}
+.tile{display:block;text-decoration:none;background:#fff;border-radius:18px;padding:10px;transition:transform .25s}
+.tile:hover{transform:translateY(-4px) rotate(-.6deg)}
+.tile img,.tile video{display:block;width:100%;height:220px;object-fit:cover;border-radius:12px}
+.tile h3{font-size:19px;margin:12px 6px 4px}
+.tile p{margin:0 6px 8px;font-size:14px;color:var(--mute)}
+.tile[hidden]{display:none}
+</style>
+<section class="band" id="proyectos">
+  <div class="wrap">
+    <h2>Proyectos destacados</h2>
+    <div class="chips" role="group" aria-label="Filtrar proyectos" id="chips"></div>
+    <div class="mosaic" id="mosaic"></div>
+  </div>
+</section>
+
+<style>
+.case{border-top:1px solid #4a142633}
+.case:nth-of-type(even){background:#fff}
+.chead{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:end;margin-bottom:34px}
+.brand{display:inline-block;font-size:14px;font-weight:700;color:var(--rosa2);margin-bottom:10px}
+.chead .type{font-size:19px;color:var(--vino);margin:16px 0 0}
+.kpis{display:flex;flex-wrap:wrap;gap:10px}
+.kpis div{flex:1 1 9em;background:var(--vino);color:var(--crema);border-radius:16px;padding:14px 16px;font-size:14px}
+.kpis b{display:block;font-size:clamp(22px,2.3vw,28px);color:var(--rosa);line-height:1.1;margin-bottom:4px}
+.lk{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.lk a{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border-radius:999px;border:1.5px solid var(--vino);color:var(--vino);text-decoration:none;font-weight:700;font-size:14px}
+.lk a:hover{background:var(--vino);color:var(--crema)}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 32px}
+.steps h4{margin:0 0 6px;font-size:13px;font-weight:700;color:var(--rosa2)}
+.steps p,.steps li{font-size:15.5px}
+.steps ul{margin:0;padding-left:18px}
+.subs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15em),1fr));gap:14px;margin-top:30px}
+.subs div{background:var(--rosa);border-radius:16px;padding:18px}
+.subs h3{font-size:18px;margin-bottom:8px;color:var(--vino)}
+.subs p{font-size:15px;margin:0}
+.subs .res{margin-top:12px;padding-top:10px;border-top:1px solid #4a142640;font-weight:700;color:var(--vino)}
+.galw{margin-top:30px}
+.gal{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;scrollbar-width:thin}
+.gal figure{flex:none;margin:0;scroll-snap-align:start}
+.gal img,.gal video{display:block;height:clamp(320px,40vw,460px);width:auto;border-radius:14px;background:#ead3da}
+.gal .w img,.gal .w video{height:auto;width:min(760px,84vw)}
+.gal figcaption{font-size:14px;color:var(--mute);margin-top:8px;max-width:30ch}
+.gnav{display:flex;gap:8px;justify-content:flex-end;margin-top:6px}
+.gnav button{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--vino);background:transparent;color:var(--vino);font-size:22px;cursor:pointer}
+.gnav button:hover{background:var(--vino);color:var(--crema)}
+@media(max-width:860px){.chead{grid-template-columns:1fr}.steps{grid-template-columns:1fr}}
+</style>
+<div id="cases"></div>
+
+<style>
+.tools{background:var(--rosa)}
+.boxes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15em),1fr));gap:14px;margin-top:30px}
+.boxes div{background:var(--crema);border-radius:16px;padding:18px}
+.boxes h3{font-size:17px;margin-bottom:12px;color:var(--vino)}
+.boxes span{display:inline-block;margin:0 6px 8px 0;padding:6px 12px;border-radius:999px;background:#fff;font-size:14px;white-space:nowrap}
+</style>
+<section class="band tools" id="herramientas">
+  <div class="wrap">
+    <h2>Herramientas que uso</h2>
+    <div class="boxes">
+      <div><h3>Pauta y analítica</h3><span>Meta Ads</span><span>Meta Business Suite</span><span>Metricool</span><span>Google Analytics</span><span>Excel</span></div>
+      <div><h3>Contenido y diseño</h3><span>Canva</span><span>CapCut</span><span>Premiere Pro</span><span>Audition</span><span>Illustrator</span></div>
+      <div><h3>Web y e-commerce</h3><span>WordPress</span><span>Netlify</span><span>SEO On-Page</span><span>Ubersuggest</span></div>
+      <div><h3>IA y organización</h3><span>Claude</span><span>IA generativa</span><span>Notion</span><span>Inglés B2</span></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.tl{margin-top:30px;border-left:2px solid var(--vino)}
+.job{display:grid;grid-template-columns:10em minmax(0,1fr);gap:6px 28px;padding:0 0 26px 24px;position:relative}
+.job::before{content:"";position:absolute;left:-8px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--rosa2)}
+.job time{font-size:14px;color:var(--mute);white-space:nowrap}
+.job h3{font-size:19px}
+.job p{margin:4px 0 0;font-size:15.5px}
+@media(max-width:600px){.job{grid-template-columns:1fr}}
+</style>
+<section class="band" id="experiencia">
+  <div class="wrap">
+    <h2>Experiencia</h2>
+    <div class="tl">
+      <div class="job"><time>2023 – hoy</time><div><h3>Club DAM · Estratega digital y Meta Ads</h3><p>Posicionamiento digital desde cero, contenido, cobertura de eventos y hoy campañas en Meta Ads, landing page y flujo de ventas por WhatsApp.</p></div></div>
+      <div class="job"><time>2024 – hoy</time><div><h3>CVPrint3D · Fundadora</h3><p>Marca propia de impresión 3D: posicionamiento, contenido de producto, venta al por mayor y Mercado Libre.</p></div></div>
+      <div class="job"><time>2025 – 2026</time><div><h3>Amaría Soñar · Analista de Marketing Digital</h3><p>Estrategia de contenido y comunidad, programa UGC, lanzamientos 360°, e-commerce y experiencias de marca.</p></div></div>
+      <div class="job"><time>2023 – 2025</time><div><h3>SEA Asesores Empresariales · Comunicación y marketing de servicios</h3><p>Contenidos y análisis de impacto digital para clientes del sector salud y científico (SubRed Centro Oriente, GCIAMT).</p></div></div>
+      <div class="job"><time>2022 – 2023</time><div><h3>Natural Wellness · Content Writer y SEO Junior</h3><p>Artículos optimizados para blog en WordPress e investigación de tendencias.</p></div></div>
+      <div class="job"><time>2021 – 2022</time><div><h3>Formex 365 y Agencia Nacional Digital</h3><p>Capacitación comercial en Excel para empresas de México y producción de contenido para campañas de servicio público.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.cta{background:var(--rosa);text-align:center}
+.big{display:inline-block;margin:18px 0 22px;padding:.12em .6em;border-radius:999px;background:var(--crema);color:var(--vino2);font-size:clamp(52px,11vw,128px);font-weight:800;letter-spacing:-.04em;line-height:1.05}
+.cta .lead{max-width:560px;margin:0 auto 26px;font-size:18px}
+.contact{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.contact a{display:flex;flex-direction:column;align-items:center;min-width:13em;padding:16px 22px;border-radius:20px;background:var(--vino);color:var(--crema);text-decoration:none}
+.contact a:hover{background:var(--vino2)}
+.contact small{color:var(--rosa);font-size:14px;overflow-wrap:anywhere}
+footer{background:var(--vino2);color:#f6efe6bb;font-size:14px;padding:22px max(5vw,16px);display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+</style>
+<section class="band cta" id="hablemos">
+  <p class="type" style="color:var(--vino);font-size:20px;margin:0">¿Tienes una marca con algo que contar?</p>
+  <div class="big">HABLEMOS</div>
+  <p class="lead">Estoy abierta a cargos de marketing digital, contenido y estrategia de marca, y a proyectos freelance.</p>
+  <div class="contact">
+    <a href="https://wa.me/573223287933"><b>WhatsApp</b><small>+57 322 328 7933</small></a>
+    <a href="mailto:vanessapinto9906@gmail.com"><b>Correo</b><small>vanessapinto9906@gmail.com</small></a>
+    <a href="https://www.linkedin.com/in/vanessapintocampos"><b>LinkedIn</b><small>/in/vanessapintocampos</small></a>
+  </div>
+</section>
+<footer><span>Vanessa Pinto Campos · Bogotá, Colombia</span><span>Digital Marketing &amp; Content Strategist</span></footer>
+
+<script>
+{
+const C=[
+{id:"c-shr",cat:["lanz","ugc"],brand:"Amaría Soñar · Caso bandera",t:"Lanzamiento de Smart Hair Repair",tile:"Producto Smart Hair Repair",
+ hook:"Not magic, hair science: un lanzamiento 360° que unió un video hecho con IA, 50 creadoras, la web y un laboratorio capilar en vivo.",
+ k:[["500","ventas en el Early Access"],["+500","asistentes a la Pop-Up"],["50","creadoras UGC e influencers"]],
+ s:[["Contexto","Amaría Soñar, marca colombiana de cuidado capilar y Hair Spa, lanzaba Smart Hair Repair: un tratamiento leave-in que repara el pelo en 4 minutos."],
+    ["Reto","Presentar un producto técnico a una comunidad grande, crear conversación antes de mostrarlo y convertir esa expectativa en ventas desde el primer día."],
+    ["Objetivo","Generar awareness y expectativa, y vender en un Early Access antes del lanzamiento oficial."],
+    ["Estrategia",["Campaña de 3 meses en 4 etapas: anticipación, expectativa, lanzamiento y post-lanzamiento.","Concepto de laboratorio que conecta el video de lanzamiento, las redes, las creadoras, la web y una experiencia física.","Early Access con regalo (cepillo portable) y pauta en Meta por etapas del funnel."]],
+    ["Mi rol",["Planeación del contenido de las 4 etapas.","Coordinación de 50 creadoras UGC e influencers, pagadas con canje.","Apoyo en el guion y concepto del video con IA, el packaging y la etiqueta.","Co-diseño de la Pop-Up Amaría Hair Science Lab."]],
+    ["Resultados",["El Early Access superó la meta con 500 ventas.","La Pop-Up recibió a más de 500 personas y generó contenido orgánico.","La campaña salió articulada con la nueva web."]]],
+ im:["shr-spots", 387, 516, "i"],lk:[["Ver el producto en la web", "https://amaria.com.co/producto/smart-hair-repair-tratamiento-reparador/"], ["Instagram @amaria_hairspa", "https://www.instagram.com/amaria_hairspa/"]],
+ g:[["shr-video", "Video de lanzamiento hecho con IA", "v", 540, 960], ["shr-teaser", "Teaser de expectativa con creadoras", "v", 540, 720], ["shr-earlyaccess", "Ventas del Early Access en la tienda", "i", 1080, 702], ["shr-etiqueta", "Etiqueta del producto que diseñé", "i", 880, 1100], ["shr-popup", "Pop-Up Amaría Hair Science Lab", "v", 540, 960], ["shr-spot", "Spot del laboratorio en la Pop-Up", "i", 387, 516], ["shr-spots", "Piscina de pelotas en la Pop-Up", "i", 387, 516], ["shr-venta", "Smart Market: zona de venta de la Pop-Up", "i", 822, 1100], ["shr-confessions", "Hair Confessions: influencers en la Pop-Up", "v", 540, 960], ["yo-evento", "Yo en la Pop-Up", "i", 732, 1100], ["yo-evento2", "Yo en otro spot de la Pop-Up", "i", 732, 1100], ["shr-prbox", "PR box para creadoras e influencers", "i", 825, 1100], ["ugc-paquetes", "Envíos de producto a las creadoras", "i", 825, 1100], ["shr-rutina", "Pieza educativa: cómo usarlo", "i", 495, 619], ["shr-termo", "Merch de la campaña", "i", 825, 1100], ["shr-producto", "Smart Hair Repair", "i", 1100, 1100]]},
+{id:"c-comunidad",cat:["ugc"],brand:"Amaría Soñar",t:"Comunidad y programa UGC",tile:"Collage de creadoras UGC",
+ hook:"Un sistema de contenido con 10 creadoras de planta que hizo crecer Instagram, TikTok y el canal de difusión en menos de un año.",
+ k:[["+30K","seguidores en Instagram"],["+14K","seguidores en TikTok"],["300 → 1.500","integrantes en el canal de difusión"]],
+ s:[["Contexto","La marca tenía 111K seguidores en Instagram, 11K en TikTok y 300 personas en su canal de difusión."],
+    ["Reto","Publicar con constancia y calidad, mantener el engagement y producir más contenido sin depender de un solo equipo."],
+    ["Objetivo","Crecer la comunidad y llevarla a comprar en cada fecha comercial."],
+    ["Estrategia",["Programa de 10 creadoras UGC de planta con 5 contenidos al mes cada una.","Nuevas ideas a partir de los videos con mejor rendimiento.","Historias diarias para engagement, educación y venta.","Canal de difusión con acceso anticipado a promociones y lanzamientos."]],
+    ["Mi rol",["Parrillas, guiones, revisión y aprobación del contenido UGC.","Producción y edición para TikTok e Instagram.","Campaña Born to Be Heated con 30 creadoras.","Gestión de comunidad y calendario comercial."]],
+    ["Resultados",["Instagram pasó de 111K a 141K seguidores.","TikTok pasó de 11K a 25K seguidores.","El canal de difusión pasó de 300 a 1.500 integrantes."]]],
+ im:["shr-confessions", 540, 960, "v"],lk:[["Instagram @amaria_hairspa", "https://www.instagram.com/amaria_hairspa/"]],
+ g:[["ugc-videos", "Videos de creadoras UGC", "v", 540, 720], ["ugc-producto", "Grabación de contenido de producto", "v", 540, 960], ["ugc-parrilla", "Parrilla de contenido para una creadora", "i", 1800, 1077]]},
+{id:"c-web",cat:["web"],brand:"Amaría Soñar",t:"Nueva web y e-commerce",tile:"Home de la nueva web de Amaría",
+ hook:"Participé en cómo debía funcionar la tienda para que una persona entendiera el producto y comprara sin fricción.",
+ k:[],
+ s:[["Contexto","Amaría renovó su página web y su tienda en línea en WordPress."],
+    ["Reto","Que la navegación, las fichas y las fotos ayudaran a decidir la compra."],
+    ["Objetivo","Una experiencia de compra clara y una web lista para el lanzamiento de Smart Hair Repair."],
+    ["Estrategia",["Revisar qué secciones agregar, cambiar o quitar.","Fichas de producto y blog con enfoque educativo y SEO.","Un shooting con modelos pensado para las necesidades de la web."]],
+    ["Mi rol",["Ideas de UX para la navegación y la compra.","Redacción de fichas y artículos de blog.","Banners, plugins de precios y revisión de pedidos.","Lineamientos de fotos para el shooting."]],
+    ["Resultados",["La nueva web salió junto con el lanzamiento de Smart Hair Repair."]]],
+ im:["web-inicio", 1800, 906, "i"],lk:[["Ver la web de Amaría", "https://amaria.com.co/producto/smart-hair-repair-tratamiento-reparador/"]],
+ g:[["web-inicio", "Inicio de la nueva web", "i", 1800, 906], ["web-ficha", "Ficha de producto que redacté", "v", 1280, 764], ["web-ugc", "Videos UGC dentro de la web", "i", 1136, 630]]},
+{id:"c-clubdam",cat:["ads","web"],brand:"Club DAM · Facatativá · 2023 – hoy",t:"Club DAM: la marca digital de un club de gimnasia",tt:"Club DAM",tile:"Niñas y niños entrenando en Club DAM",
+ hook:"Llevo más de tres años con el club: construí su presencia digital desde cero y hoy manejo su estrategia, su pauta en Meta y su landing page.",
+ k:[["+3 años","construyendo la marca"],["4","programas comunicados: Baby, Junior y Matro DAM y el vacacional"],["1 embudo","anuncio, WhatsApp, clase de prueba e inscripción"]],
+ s:[["Contexto","Club DAM es un club de gimnasia artística en Facatativá, con programas por edad: Matro DAM (1 a 3 años), Baby DAM (4 a 6 años) y Junior DAM (desde 7 años)."],
+    ["Reto","Pasar de no tener una presencia digital clara a ser el club que las familias de la zona encuentran, entienden y contactan."],
+    ["Objetivo","Posicionar la marca en Facatativá y sus alrededores, y convertir el interés en clases de prueba e inscripciones."],
+    ["Estrategia",["Etapa 1 (2023–2025): identidad visual, dirección creativa y contenido en Instagram, TikTok y Facebook.","Etapa 2 (2026): campañas en Meta Ads por programa, conectadas a un flujo de atención por WhatsApp.","Una landing page que reúne todo el club y lleva a escribir.","Análisis de mercado de Mosquera, Madrid, Bojacá y Funza para decidir nuevos programas."]],
+    ["Mi rol",["Estrategia digital y dirección creativa.","Reels, cobertura en vivo de eventos y campañas promocionales, educativas y motivacionales.","Pauta, respuesta de chats y seguimiento de cada lead.","Diseño y publicación de la landing."]],
+    ["Resultados",["Cada campaña lleva a las familias a WhatsApp y termina en clases de prueba e inscripciones.","El club pasó de Google Sites a una landing page propia, pensada para convertir."]]],
+ im:["dam-baby", 540, 960, "v"],lk:[["Ver la landing page", "https://clubdam.netlify.app"], ["Instagram @clubdam.co", "https://www.instagram.com/clubdam.co/"]],
+ g:[["dam-festival", "Cobertura del festival de gimnasia", "v", 540, 960], ["dam-baby", "Contenido de Baby DAM", "v", 540, 960], ["dam-vacvideo", "Video del vacacional de diciembre", "v", 540, 960], ["dam-vacvideo2", "Segundo video del vacacional", "v", 540, 960], ["dam-car1", "Carrusel del vacacional", "i", 880, 1100], ["dam-car2", "Carrusel del vacacional, segunda pieza", "i", 880, 1100], ["dam-vac1", "Actividades del vacacional", "i", 880, 1100], ["dam-vac2", "Pieza con precios del vacacional", "i", 880, 1100], ["dam-post", "Post del vacacional", "i", 880, 1100]]},
+{id:"c-cvprint",cat:["ugc"],brand:"Marca propia · 2024 – hoy",t:"CVPrint3D",tile:"Souvenirs y accesorios impresos en 3D",
+ hook:"Mi emprendimiento de souvenirs, decoraciones y accesorios impresos en 3D, que vendo al por mayor y al detal.",
+ k:[],
+ s:[["Contexto","Marca propia de impresión 3D con presencia en Instagram, TikTok y Mercado Libre."],
+    ["Reto","Construir desde cero una marca reconocible en un nicho nuevo, y lograr que los productos se entiendan y se antojen en redes."],
+    ["Objetivo","Posicionar a CVPrint3D como marca de souvenirs, decoraciones y accesorios, y crecer las ventas al por mayor."],
+    ["Estrategia",["Un posicionamiento claro: souvenirs, decoraciones y accesorios en 3D.","Perfil y contenido minimalista, centrado en el producto y en vender.","Ofertas al por mayor para negocios y eventos, y venta al detal en redes y Mercado Libre."]],
+    ["Mi rol",["Estrategia, fotos, video, textos, ventas y atención al cliente."]],
+    ["Resultados",["Una marca propia que vende al por mayor y al detal desde 2024."]]],
+ im:["cv-instagram", 1800, 1175, "i"],lk:[["Instagram @cvprint3d", "https://www.instagram.com/cvprint3d/"]],
+ g:[["cv-instagram", "Perfil de Instagram", "i", 1800, 1175], ["cv-charms", "Charms impresos en 3D para un pedido al por mayor", "i", 825, 1100], ["cv-matera", "Video de producto", "v", 540, 960]]}
+
+];
+const F=[["all","Todos"],["lanz","Lanzamientos"],["ugc","Contenido y UGC"],["ads","Meta Ads y conversión"],["web","Web y e-commerce"]];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const chips=document.getElementById("chips"),mo=document.getElementById("mosaic"),cs=document.getElementById("cases");
+mo.innerHTML=C.map(c=>`<a class="tile" href="#${c.id}" data-cat="${c.cat.join(" ")}">${c.im[3]==="v"?`<video src="media/${c.im[0]}.mp4" poster="media/${c.im[0]}.jpg" width="${c.im[1]}" height="${c.im[2]}" muted loop playsinline preload="none" aria-label="${esc(c.tile)}"></video>`:`<img src="media/${c.im[0]}.webp" alt="${esc(c.tile)}" width="${c.im[1]}" height="${c.im[2]}" loading="lazy">`}<h3>${esc(c.tt||c.t)}</h3><p>${esc(c.brand)}</p></a>`).join("");
+cs.innerHTML=C.map(c=>`<section class="band case" id="${c.id}"><div class="wrap"><div class="chead"><div><span class="brand">${esc(c.brand)}</span><h2>${esc(c.t)}</h2><p class="type">${esc(c.hook)}</p>${c.lk?`<div class="lk">${c.lk.map(l=>`<a href="${l[1]}">${esc(l[0])} ↗</a>`).join("")}</div>`:""}</div>${c.k.length?`<div class="kpis">${c.k.map(k=>`<div><b>${esc(k[0])}</b>${esc(k[1])}</div>`).join("")}</div>`:""}</div><div class="steps">${c.s.map(s=>`<div><h4>${esc(s[0])}</h4>${Array.isArray(s[1])?`<ul>${s[1].map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:`<p>${esc(s[1])}</p>`}</div>`).join("")}</div>${c.sub?`<div class="subs">${c.sub.map(x=>`<div><h3>${esc(x[0])}</h3><p>${esc(x[1])}</p></div>`).join("")}</div>`:""}<div class="galw"><div class="gal">${c.g.map(g=>`<figure class="${g[3]>g[4]?"w":""}">${g[2]==="v"?`<video src="media/${g[0]}.mp4" poster="media/${g[0]}.jpg" width="${g[3]}" height="${g[4]}" muted loop playsinline preload="none" aria-label="${esc(g[1])}"></video>`:`<img src="media/${g[0]}.webp" alt="${esc(g[1])}" width="${g[3]}" height="${g[4]}" loading="lazy">`}<figcaption>${esc(g[1])}</figcaption></figure>`).join("")}</div><div class="gnav"><button type="button" class="gp" aria-label="Anterior">‹</button><button type="button" class="gn" aria-label="Siguiente">›</button></div></div></div></section>`).join("");
+chips.innerHTML=F.map((f,i)=>`<button type="button" id="f-${f[0]}" data-f="${f[0]}" aria-pressed="${i===0}">${f[1]}</button>`).join("");
+chips.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const f=b.dataset.f;chips.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));mo.querySelectorAll(".tile").forEach(t=>{t.hidden=f!=="all"&&!t.dataset.cat.split(" ").includes(f)})});
+cs.addEventListener("click",e=>{const b=e.target.closest(".gnav button");if(!b)return;const g=b.closest(".galw").querySelector(".gal");g.scrollBy({left:(b.classList.contains("gn")?1:-1)*g.clientWidth*.8,behavior:"smooth"})});
+const vo=new IntersectionObserver(es=>es.forEach(x=>{const v=x.target;if(x.isIntersecting){v.play().catch(()=>{})}else v.pause()}),{threshold:.4});
+if(!matchMedia("(prefers-reduced-motion: reduce)").matches)document.querySelectorAll("video").forEach(v=>vo.observe(v));
+cs.querySelectorAll("video").forEach(v=>{v.controls=matchMedia("(prefers-reduced-motion: reduce)").matches});
+const AUD=new Set(["shr-video","shr-popup","shr-confessions","dam-festival","dam-baby","dam-vacvideo","dam-vacvideo2","cv-matera"]);
+const OFF='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M17 9l5 6M22 9l-5 6" fill="none"/></svg><span>Sonido</span>';
+const ON='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12" fill="none"/></svg><span>Silenciar</span>';
+document.querySelectorAll("video").forEach(v=>{const n=(v.getAttribute("src")||"").slice(6,-4);if(!AUD.has(n))return;const b=document.createElement("button");b.type="button";b.className="snd";b.setAttribute("aria-label","Activar sonido");b.innerHTML=OFF;v.insertAdjacentElement("afterend",b)});
+const reset=()=>document.querySelectorAll(".snd").forEach(x=>{x.innerHTML=OFF;x.setAttribute("aria-label","Activar sonido");x.classList.remove("on")});
+document.addEventListener("click",e=>{const b=e.target.closest(".snd");if(!b)return;e.preventDefault();e.stopPropagation();const v=b.previousElementSibling;const turnOn=v.muted;document.querySelectorAll("video").forEach(x=>{x.muted=true});reset();if(turnOn){v.muted=false;v.play().catch(()=>{});b.innerHTML=ON;b.setAttribute("aria-label","Silenciar");b.classList.add("on")}},true);
+}
+</script>
+</body>
+</html>
