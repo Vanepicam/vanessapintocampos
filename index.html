@@ -107,7 +107,7 @@ nav .links a:hover{background:#ffffff1a}
 </style>
 <section class="band" id="sobre">
   <div class="wrap sobre">
-    <img src="media/yo.webp" alt="Vanessa Pinto Campos" width="857" height="1100" class="me">
+    <img src="media/yo.webp" alt="Vanessa Pinto Campos" width="700" height="850" class="me">
     <div>
       <h2>Hola, soy Vane</h2>
       <p class="type">Comunico, creo y conecto. Mi trabajo es convertir una idea de marca en una campaña que la gente quiere ver y comprar.</p>
@@ -158,8 +158,10 @@ nav .links a:hover{background:#ffffff1a}
 
 <style>
 .nums{background:var(--vino);color:var(--crema)}
-.grid6{display:grid;grid-template-columns:repeat(auto-fit,minmax(11em,1fr));gap:28px 32px;margin-top:34px}
-.grid6 strong{display:block;font-size:clamp(34px,4.4vw,52px);font-weight:800;color:var(--rosa);line-height:1;white-space:nowrap;letter-spacing:-.03em}
+.grid6{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15em),1fr));gap:34px 40px;margin-top:34px}
+@media(min-width:900px){.grid6{grid-template-columns:repeat(3,1fr)}}
+.grid6>div{min-width:0}
+.grid6 strong{display:block;margin-bottom:10px;font-size:clamp(32px,3.6vw,48px);font-weight:800;color:var(--rosa);line-height:1;white-space:nowrap;letter-spacing:-.03em}
 .grid6 span{font-size:15px}
 </style>
 <section class="band nums">
